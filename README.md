@@ -15,8 +15,11 @@ Estruturar um script reproduzível em Python com variáveis, laço de repetiçã
 
 ## Exemplo de saída
 PAC-01 | Perda: 6.4% | IMC: 22.1 kg/m² -> Alerta alto: perda ponderal >= 5%
+
 PAC-02 | Perda: 2.4% | IMC: 23.6 kg/m² -> Atenção: perda ponderal entre 2% e 4,9%
+
 PAC-03 | Perda: 11.9% | IMC: 24.2 kg/m² -> Alerta alto: perda ponderal >= 5%
+
 PAC-04 | Perda: 1.5% | IMC: 21.7 kg/m² -> Sem alerta de perda ponderal relevante (< 2%)
 
 ## Limitações clínicas e éticas
