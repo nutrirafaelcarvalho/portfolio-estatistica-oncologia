@@ -22,7 +22,7 @@ No algoritmo, foram adotadas três faixas de estratificação baseadas exclusiva
 
 ## Variáveis e Arquitetura Lógica do Script
 
-Cada paciente fictício foi estruturado em dicionários Python dentro de uma lista iterável, contendo:
+Cada paciente fictício foi estruturado em tuplas Python dentro de uma lista iterável, contendo:
 
 * `id`: identificador anônimo do paciente (`PAC-01` a `PAC-04`);
 * `peso_habitual_kg`: peso usual antes da perda ponderal (kg);
