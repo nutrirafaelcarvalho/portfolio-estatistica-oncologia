@@ -29,16 +29,14 @@ No algoritmo, foram adotadas três faixas de estratificação baseadas exclusiva
 Cada paciente fictício foi estruturado em dicionários Python dentro de uma lista iterável, contendo:
 
 * `id`: identificador anônimo do paciente (`PAC-01` a `PAC-04`);
-* `peso_habitual_kg`: peso usual antes da perda ponderal ($\text{kg}$);
-* `peso_atual_kg`: peso aferido na avaliação atual ($\text{kg}$);
-* `altura_m`: estatura ($\text{m}$).
+* `peso_habitual_kg`: peso usual antes da perda ponderal (`kg`);
+* `peso_atual_kg`: peso aferido na avaliação atual (`kg`);
+* `altura_m`: estatura (`m`).
 
 O fluxo computacional executa sequencialmente:
 
-1. **Cálculo da perda ponderal percentual:**
-   $$\text{Perda (\%)} = \left(\frac{\text{Peso Habitual} - \text{Peso Atual}}{\text{Peso Habitual}}\right) \times 100$$
-2. **Cálculo do IMC atual:**
-   $$\text{IMC} = \frac{\text{Peso Atual}}{\text{Altura}^2}$$
+1. **Cálculo da perda ponderal percentual:** `Perda (%) = ((Peso Habitual - Peso Atual) / Peso Habitual) * 100`
+2. **Cálculo do IMC atual:** `IMC = Peso Atual / (Altura ** 2)`
 3. **Classificação condicional encadeada (`if / elif / else`):** atribuição automática da faixa de alerta nutricional.
 4. **Saída tabular formatada:** exibição padronizada dos indicadores calculados por paciente.
 
